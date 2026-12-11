@@ -2,7 +2,7 @@
 
 import { objectKeys } from "ts-extras";
 import { useBench } from "~/lib/bench-context";
-import { providers, runtimes } from "~/lib/const";
+import { providers } from "~/lib/const";
 
 export function HistoryTable() {
   const { history } = useBench();
@@ -27,7 +27,6 @@ export function HistoryTable() {
           <tr className="border-b border-border text-muted-foreground">
             <th className="py-2.5 pr-4 font-normal">Run</th>
             <th className="py-2.5 pr-4 font-normal">Template</th>
-            <th className="py-2.5 pr-4 font-normal">Runtime</th>
             {usedProviders.map((providerKey) => (
               <th key={providerKey} className="py-2.5 pr-4 font-normal">
                 {providers[providerKey].name}
@@ -55,7 +54,6 @@ export function HistoryTable() {
               <tr key={entry.id} className="text-muted-foreground">
                 <td className="py-2.5 pr-4 font-mono text-sm tabular-nums">#{entry.id}</td>
                 <td className="py-2.5 pr-4">{entry.template}</td>
-                <td className="py-2.5 pr-4">{runtimes[entry.runtime].label}</td>
                 {usedProviders.map((providerKey) => {
                   const duration = entry.durations[providerKey];
 
