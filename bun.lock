@@ -17,7 +17,7 @@
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "tailwind-merge": "^3.7.0",
-        "takumi-js": "^2.18.0",
+        "takumi-js": "2.23.0",
         "zod": "^4.6.7",
       },
       "devDependencies": {
@@ -239,27 +239,27 @@
 
     "@tailwindcss/postcss": ["@tailwindcss/postcss@4.3.3", "", { "dependencies": { "@alloc/quick-lru": "^5.2.0", "@tailwindcss/node": "4.3.3", "@tailwindcss/oxide": "4.3.3", "postcss": "^8.5.16", "tailwindcss": "4.3.3" } }, "sha512-JTSZZGQi1AyKirbLN3azmjVzef92tcX7h+iSqPdaeStyFpGpDlKvvpxeOE8njhbUanbRwr3z8DyzhICWnMtQeg=="],
 
-    "@takumi-rs/core": ["@takumi-rs/core@2.18.0", "", { "dependencies": { "@takumi-rs/helpers": "2.18.0" }, "optionalDependencies": { "@takumi-rs/core-darwin-arm64": "2.18.0", "@takumi-rs/core-darwin-x64": "2.18.0", "@takumi-rs/core-linux-arm64-gnu": "2.18.0", "@takumi-rs/core-linux-arm64-musl": "2.18.0", "@takumi-rs/core-linux-x64-gnu": "2.18.0", "@takumi-rs/core-linux-x64-musl": "2.18.0", "@takumi-rs/core-win32-arm64-msvc": "2.18.0", "@takumi-rs/core-win32-x64-msvc": "2.18.0" }, "peerDependencies": { "csstype": "*" }, "optionalPeers": ["csstype"] }, "sha512-ObjF9DNjw4Vv04PdG+gw5usojZcAb6qgK956kllGlj6sF3M/PSd7/LHLEL/J5oaGRUexXhSMaECU5UeeFwnYNA=="],
+    "@takumi-rs/core": ["@takumi-rs/core@2.23.0", "", { "dependencies": { "@takumi-rs/helpers": "2.23.0" }, "optionalDependencies": { "@takumi-rs/core-darwin-arm64": "2.23.0", "@takumi-rs/core-darwin-x64": "2.23.0", "@takumi-rs/core-linux-arm64-gnu": "2.23.0", "@takumi-rs/core-linux-arm64-musl": "2.23.0", "@takumi-rs/core-linux-x64-gnu": "2.23.0", "@takumi-rs/core-linux-x64-musl": "2.23.0", "@takumi-rs/core-win32-arm64-msvc": "2.23.0", "@takumi-rs/core-win32-x64-msvc": "2.23.0" }, "peerDependencies": { "csstype": "*" }, "optionalPeers": ["csstype"] }, "sha512-G0vJKR/6P1I8+ZJuexthyqLpfWlB/gi7LafgTVqhXFRR/NDNq6IFb/yMQbPlUQBF8qKo4b+I7DZZO0umI8DlCA=="],
 
-    "@takumi-rs/core-darwin-arm64": ["@takumi-rs/core-darwin-arm64@2.18.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-80sKfdV0zPr43uVefpbCZm1T73KewsGFi9U2OhPi+iyEdoviq18GjZoZkGNldGX5xcLECGZb1+WcbBhKRG0p5g=="],
+    "@takumi-rs/core-darwin-arm64": ["@takumi-rs/core-darwin-arm64@2.23.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-mzRiRFr2tchm7fgDlaqLdepyOaWs3cCeGTkYwjRQV9ph13x/7E23vd4BlAGy0aKXNJz7r6rQIjVknzYrTM4HPg=="],
 
-    "@takumi-rs/core-darwin-x64": ["@takumi-rs/core-darwin-x64@2.18.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-rcO2+Dn2ylvhEbv4FS358weq6qsebImXM3tWBP2P7Nv+boYogDvI79wBySqhokeafbXNhBzyCR5V+YvpvrQxOA=="],
+    "@takumi-rs/core-darwin-x64": ["@takumi-rs/core-darwin-x64@2.23.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-MT8TSjC62Jxd0kSsDUHa/Cd9cwoIiBRWUkylBAhf8IU8BXrY+3KVHhU9H0tsFr8lP+KD++kNVbpvwN0lTH/0Kg=="],
 
-    "@takumi-rs/core-linux-arm64-gnu": ["@takumi-rs/core-linux-arm64-gnu@2.18.0", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-M+zq9bizknHQ79QdpaXEOBInW61DTU05s7FDV6vB8km3p68uCbJmKmGud4gL+J1mL3B0466l7USqdW8CXYzfAQ=="],
+    "@takumi-rs/core-linux-arm64-gnu": ["@takumi-rs/core-linux-arm64-gnu@2.23.0", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-c7qMB4bJH2tI6b9qVbeWLvQlX/2nornJ2lupw1yXmoPkMgXM2zrqvVmFh5uwLMGXEc+Nujwwekzt+l6p/LJWqw=="],
 
-    "@takumi-rs/core-linux-arm64-musl": ["@takumi-rs/core-linux-arm64-musl@2.18.0", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-wjDo0rPte4ukEAJF/SXkIhawwa659uM3Gd2qXP8nLZmJ4LNtfzSdGtFGjQUw5sHHvKRguppoiZbZsBlmB6Z0fA=="],
+    "@takumi-rs/core-linux-arm64-musl": ["@takumi-rs/core-linux-arm64-musl@2.23.0", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-4bZ0gbCA3mwyh0ATJAsS/KBpJk8IeSUtuEEWY3HqUfi9k5boqlNIj7jLkxRHCU5L3O+DV3E7+6s9MwqAn10gjw=="],
 
-    "@takumi-rs/core-linux-x64-gnu": ["@takumi-rs/core-linux-x64-gnu@2.18.0", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-qpQSumP6131gQs+LZ1slQ91nGxMrFILtshNt8rCFfGu+IneA8lR3Vh9oIIehldOShzyXwa7AfoabnIjttlYyqA=="],
+    "@takumi-rs/core-linux-x64-gnu": ["@takumi-rs/core-linux-x64-gnu@2.23.0", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-RK2WWSU+QjWKYmTq2SZqEmAmTFjq7Q2RI6JOVwZq61goAjiNLRmdXMw6vEeVi+SzkmrogWVEDAFu4tAvcwYCJA=="],
 
-    "@takumi-rs/core-linux-x64-musl": ["@takumi-rs/core-linux-x64-musl@2.18.0", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-Fqau1EjWqqFkEIjUQBIK5tdP1xM2ZEvESuTY+hpJw875IRyD0INCLffz5WDurh3+2hUOQ3EVm0/kwea85MKqZQ=="],
+    "@takumi-rs/core-linux-x64-musl": ["@takumi-rs/core-linux-x64-musl@2.23.0", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-iR2zwNDLlsaJJO4OqMVG3+j94HxfBn/h3ZGHrsTBOm6CWjFwrpjttyE5dAh+XzLZnIc0qHjUsFd9awmZY4aqsg=="],
 
-    "@takumi-rs/core-win32-arm64-msvc": ["@takumi-rs/core-win32-arm64-msvc@2.18.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-yoIkNB8EFtrvIcP5c777Tkru6vrVTduSP8py197piaUCPyHGutrg3fGeTtcgHXPpqGMQDCEyF04IgMZH7Wb6bw=="],
+    "@takumi-rs/core-win32-arm64-msvc": ["@takumi-rs/core-win32-arm64-msvc@2.23.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-QceITI42lmykiMgjffF3rFvrSfL1NzJxH3Vsxz5FHpvvyDXXtz1c2iEdBHUJpEaYp+uWIS30dCTnFhgLv0IGCQ=="],
 
-    "@takumi-rs/core-win32-x64-msvc": ["@takumi-rs/core-win32-x64-msvc@2.18.0", "", { "os": "win32", "cpu": "x64" }, "sha512-eTvXzGx0bcnP/5oo5CcyD/lW5XKl/QnsEG7g2Q14+kqMilWi2LAXoYDFXcu22nwU47kBXtTAOikSKYQu6yz4yA=="],
+    "@takumi-rs/core-win32-x64-msvc": ["@takumi-rs/core-win32-x64-msvc@2.23.0", "", { "os": "win32", "cpu": "x64" }, "sha512-2Na8bLnNWh3QQ0vfoJWNUB44fUk94AFMqg8j856gRN9LrzjF6C/ZWIbNe0EBn6APm7iDLYl3cxPi3YcVAlhexw=="],
 
-    "@takumi-rs/helpers": ["@takumi-rs/helpers@2.18.0", "", { "peerDependencies": { "preact": "^10.0.0 || ^11.0.0", "react": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["preact", "react"] }, "sha512-nOYJXfmDpAN8p4FA5VeY67AA8XBbqkgxxh29/sWmsax339eDwYSStiQkdheKaN5Eg9Q4C48UKNZ0cRPhN9+nqg=="],
+    "@takumi-rs/helpers": ["@takumi-rs/helpers@2.23.0", "", { "peerDependencies": { "preact": "^10.0.0 || ^11.0.0", "react": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["preact", "react"] }, "sha512-b2YeEAMC2+bZXlcRQy/Dm6srFNmyMbjn213OkrOdGRvlJxye9UT2O5tWIIbPT3iQRxHUnU/fc0S1lGuMmWXf1w=="],
 
-    "@takumi-rs/wasm": ["@takumi-rs/wasm@2.18.0", "", { "dependencies": { "@takumi-rs/helpers": "2.18.0" }, "peerDependencies": { "csstype": "*" }, "optionalPeers": ["csstype"] }, "sha512-tsDgPtJXGPkBn6C1e9jhJWoWtl0KHrLdSDdHE19RBcON3oPNi6DLV9/byzR6k8rlkrhPQrxhdErhv9Xh3OpdfA=="],
+    "@takumi-rs/wasm": ["@takumi-rs/wasm@2.23.0", "", { "dependencies": { "@takumi-rs/helpers": "2.23.0" }, "peerDependencies": { "csstype": "*" }, "optionalPeers": ["csstype"] }, "sha512-210P3J4vHThUf7Mwfkv/Tjrg8uFiwpBnd4cCHCd+p/q4Fm5J4/HZeBAe7tuVSC63DW75UuJrd8HciYR+QZfdKg=="],
 
     "@types/bun": ["@types/bun@1.4.4", "", { "dependencies": { "bun-types": "1.4.4" } }, "sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ=="],
 
@@ -399,7 +399,7 @@
 
     "tailwindcss": ["tailwindcss@4.3.3", "", {}, "sha512-gOhV3P7ufE62QDGg1zVaTgCR+EtPv92k2nIhVcVKcLmxT1sUBsQGhnZj175j+MqRt4zLF7ic+sCYjfhxMxj7YQ=="],
 
-    "takumi-js": ["takumi-js@2.18.0", "", { "dependencies": { "@takumi-rs/core": "2.18.0", "@takumi-rs/helpers": "2.18.0", "@takumi-rs/wasm": "2.18.0" } }, "sha512-YttUIHzSgU/6IJZC85gQrUqQj7ndzEqzpmv3TqYhspaSYmQ0YFTu/6Tbh49tUGrTc7SSma1PDNEFQj05b5OnJg=="],
+    "takumi-js": ["takumi-js@2.23.0", "", { "dependencies": { "@takumi-rs/core": "2.23.0", "@takumi-rs/helpers": "2.23.0", "@takumi-rs/wasm": "2.23.0" } }, "sha512-eTQs8I1+ESh1TKDZZKc5nr6n7CYY+UVcw92ZsKNA6HPUhlMBAIlSlAO3icf8/sTVr+k88BmEbpcWn2kO/oBuyg=="],
 
     "tapable": ["tapable@2.3.3", "", {}, "sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A=="],
 
